@@ -1,3 +1,4 @@
+"use client";
 // ── UserDashboard.tsx ─────────────────────────────────────────────────────────
 // ChromaCore-redesigned smart home dashboard.
 //
@@ -1030,7 +1031,7 @@ const UserDashboard: React.FC<UserDashboardProps> = ({ user, onLogout }) => {
 
   /** Admin: update user lamp access */
   const handleUpdateAccess = useCallback(async (userId: number, newAllowed: number[]) => {
-    await mockApi.updateUser(userId, { allowedLamps: newAllowed });
+    await mockApi.updateUserAccess(userId, newAllowed);
     const updated = await mockApi.getUsers();
     setAllUsers(updated);
     addToast('success', '✓', 'Access updated', '');

@@ -1,3 +1,4 @@
+"use client";
 // ── AnalyticsPage.tsx ─────────────────────────────────────────────────────────
 // ChromaCore-styled analytics dashboard.
 //

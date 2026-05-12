@@ -1,3 +1,4 @@
+"use client";
 // ── LampCard.tsx ──────────────────────────────────────────────────────────────
 // ChromaCore-redesigned smart accessory control card.
 //
@@ -349,7 +350,7 @@ const LampCard: React.FC<LampCardProps> = memo(({
   return (
     <motion.div
       layout
-      variants={cardVariants}
+      variants={cardVariants as any}
       initial="hidden"
       animate="visible"
       exit="exit"

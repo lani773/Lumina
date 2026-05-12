@@ -1,3 +1,4 @@
+"use client";
 // ── ScenesPage.tsx ────────────────────────────────────────────────────────────
 // ChromaCore-styled scene management page.
 //

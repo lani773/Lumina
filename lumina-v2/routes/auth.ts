@@ -13,7 +13,7 @@ router.post('/login', async (req, res) => {
   const users = await mockApi.getUsers();
   const user = users.find(u => u.email === email);
   
-  if (!user || !(await bcrypt.compare(password, user.password))) {
+  if (!user || !(await bcrypt.compare(password, user.password || ''))) {
     return res.status(401).json({ message: 'Invalid credentials' });
   }
   

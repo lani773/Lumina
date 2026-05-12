@@ -1,3 +1,4 @@
+"use client";
 // ── HistoryPanel.tsx ──────────────────────────────────────────────────────────
 // ChromaCore-styled slide-out activity history panel.
 //
