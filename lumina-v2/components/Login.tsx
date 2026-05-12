@@ -1,3 +1,4 @@
+"use client";
 // ── Login.tsx ─────────────────────────────────────────────────────────────────
 // ChromaCore-styled authentication page.
 //
@@ -137,7 +138,7 @@ const InputField: React.FC<InputFieldProps> = ({
           type="button"
           className="cc-eye"
           onClick={() => setShowPw(s => !s)}
-          tabIndex={-1}
+          tabIndex={0}
           aria-label={showPw ? 'Hide password' : 'Show password'}
         >
           <i className={showPw ? 'fas fa-eye-slash' : 'fas fa-eye'} />

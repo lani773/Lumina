@@ -1,3 +1,4 @@
+"use client";
 // ── SettingsPage.tsx ──────────────────────────────────────────────────────────
 // ChromaCore-styled settings page.
 //

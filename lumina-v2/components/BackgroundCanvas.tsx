@@ -1,3 +1,4 @@
+"use client";
 // ── BackgroundCanvas.tsx ──────────────────────────────────────────────────────
 // The ChromaCore living background system.
 // Renders ONCE at the root level (App.tsx) at z-index 0.

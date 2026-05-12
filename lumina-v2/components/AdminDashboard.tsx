@@ -1,3 +1,4 @@
+"use client";
 // ── AdminDashboard.tsx ────────────────────────────────────────────────────────
 // ChromaCore-redesigned admin control console.
 //
@@ -889,6 +890,7 @@ const AdminDashboard: React.FC<AdminDashboardProps> = ({ user, onLogout }) => {
 
   // ── Firmware modal ─────────────────────────────────────────────────────
   const [firmwareCode,   setFirmwareCode]   = useState('');
+  const [copied, setCopied] = useState(false);
   const [showFirmware,   setShowFirmware]   = useState(false);
 
   // ── Data refresh ───────────────────────────────────────────────────────
@@ -987,7 +989,7 @@ const AdminDashboard: React.FC<AdminDashboardProps> = ({ user, onLogout }) => {
     e.preventDefault();
     if (!newLampDeviceId || !newLampPin) { addToast('Please select a device and pin', 'error'); return; }
     try {
-      await mockApi.addLamp({ deviceId: Number(newLampDeviceId), pin: Number(newLampPin), name: newLampName, room: newLampRoom || 'Default Room', type: newLampType as any, status: false, isLocked: false, brightness: 100, color: '#ffffff' }, user.tenantId);
+      await mockApi.addLamp({ deviceId: Number(newLampDeviceId), pin: Number(newLampPin), name: newLampName, room: newLampRoom || 'Default Room', type: newLampType as any, status: false, isLocked: false, brightness: 100, color: '#ffffff', energyWatts: 0 }, user.tenantId);
       setShowAddLamp(false);
       setNewLampName(''); setNewLampRoom(''); setNewLampPin(''); setNewLampDeviceId(''); setNewLampType('lamp');
       refreshData();
@@ -1295,9 +1297,11 @@ const AdminDashboard: React.FC<AdminDashboardProps> = ({ user, onLogout }) => {
                 onClick={() => {
                   navigator.clipboard.writeText(firmwareCode);
                   addToast('Code copied to clipboard ✦', 'success');
+                  setCopied(true);
+                  setTimeout(() => setCopied(false), 2000);
                 }}
               >
-                <i className="fas fa-copy" /> Copy to Clipboard
+                <i className={copied ? 'fas fa-check' : 'fas fa-copy'} /> {copied ? 'Copied!' : 'Copy to Clipboard'}
               </button>
             </div>
           </Modal>

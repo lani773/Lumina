@@ -1,3 +1,4 @@
+"use client";
 // ScheduleModal.tsx — 5-step schedule wizard
 // ChromaCore redesign: Action > Type > Time > Days > Review
 import React, { useState, useEffect } from 'react';

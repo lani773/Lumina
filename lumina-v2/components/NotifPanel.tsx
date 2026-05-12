@@ -1,3 +1,4 @@
+"use client";
 // NotifPanel.tsx — ChromaCore notifications side panel
 import React from 'react';
 import { motion } from 'motion/react';

@@ -1,3 +1,4 @@
+"use client";
 // ── BillingPage.tsx ───────────────────────────────────────────────────────────
 // ChromaCore-styled subscription management page.
 //

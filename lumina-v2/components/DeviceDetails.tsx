@@ -1,3 +1,4 @@
+"use client";
 // ── DeviceDetails.tsx ─────────────────────────────────────────────────────────
 // ChromaCore-styled hardware management interface for a single ESP32 device.
 //

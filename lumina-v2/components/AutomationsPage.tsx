@@ -1,3 +1,4 @@
+"use client";
 // ── AutomationsPage.tsx ───────────────────────────────────────────────────────
 // ChromaCore-styled automation rules page.
 //

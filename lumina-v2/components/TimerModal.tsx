@@ -1,3 +1,4 @@
+"use client";
 // ── TimerModal.tsx ────────────────────────────────────────────────────────────
 // ChromaCore-styled timer modal.
 //
